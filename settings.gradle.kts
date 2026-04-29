@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "gözcü"
+rootProject.name = "miniDrone"
 include(":app")
